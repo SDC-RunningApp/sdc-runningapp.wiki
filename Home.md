@@ -1,1 +1,1 @@
-![][[doc/architecture.png]] Welcome to the sdc-runningapp wiki!
+![[doc/architecture.png]] Welcome to the sdc-runningapp wiki!
